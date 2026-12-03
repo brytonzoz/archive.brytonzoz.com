@@ -33,7 +33,7 @@ export type ShippedProject = {
   totals: { revenue: number; people: number; source: string };
 };
 
-export const SHIPPED_AS_OF = '2026-11-25';
+export const SHIPPED_AS_OF = '2026-12-03';
 
 export const SHIPPED_PROJECTS: ShippedProject[] = [
   {
@@ -56,24 +56,24 @@ export const SHIPPED_PROJECTS: ShippedProject[] = [
     stats: [
       {
         label: 'Revenue',
-        value: 5930.19,
+        value: 6732.94,
         format: 'usd',
-        source: 'Shopify net sales (after discounts, before shipping and tax), all orders Sep 15 - Nov 25, 2026: FROM sales SHOW net_sales',
+        source: 'Shopify net sales (after discounts, before shipping and tax), all orders Sep 15 - Dec 3, 2026: FROM sales SHOW net_sales',
       },
       {
         label: 'Orders',
-        value: 108,
+        value: 130,
         format: 'count',
-        source: 'Shopify ordersCount status:any (0 test, 0 cancelled, 0 refunded), Nov 25, 2026',
+        source: 'Shopify ordersCount status:any (0 test, 0 cancelled, 0 refunded), Dec 3, 2026',
       },
       {
         label: 'Customers',
-        value: 94,
+        value: 110,
         format: 'count',
-        source: 'Shopify distinct customers with an order: FROM sales SHOW customers, all time to Nov 25, 2026',
+        source: 'Shopify distinct customers with an order: FROM sales SHOW customers, all time to Dec 3, 2026',
       },
     ],
-    totals: { revenue: 5930.19, people: 94, source: 'The Revenue and Customers numbers above' },
+    totals: { revenue: 6732.94, people: 110, source: 'The Revenue and Customers numbers above' },
   },
   {
     slug: 'mopkin',
@@ -95,26 +95,26 @@ export const SHIPPED_PROJECTS: ShippedProject[] = [
     stats: [
       {
         label: 'Monthly users',
-        value: 526,
+        value: 580,
         format: 'count',
-        source: 'PostHog project "Mopkin": distinct people with any in-app event ($lib posthog-ios) in the 30 days to Nov 25, 2026 22:24 UTC, iOS Simulator runs ($is_emulator) and the test cohort excluded (205 in the last 7 days)',
+        source: 'PostHog project "Mopkin": distinct people with any in-app event ($lib posthog-ios) in the 30 days to Dec 3, 2026 21:37 UTC, iOS Simulator runs ($is_emulator) and the test cohort excluded (196 in the last 7 days)',
       },
       {
         label: 'Tasks done',
-        value: 7017,
+        value: 8357,
         format: 'count',
-        source: 'PostHog project "Mopkin": "task completed" events from real devices (posthog-ios, iOS Simulator excluded), all time to Nov 25, 2026 22:24 UTC',
+        source: 'PostHog project "Mopkin": "task completed" events from real devices (posthog-ios, iOS Simulator excluded), all time to Dec 3, 2026 21:37 UTC',
       },
       {
         label: 'Rating',
-        value: 5,
+        value: 4.89286,
         format: 'rating',
-        source: 'App Store: 5.0 from 24 ratings, all five stars (iTunes lookup id 6792544692, US, Nov 25, 2026)',
+        source: 'App Store: 4.9 from 28 ratings, average 4.89 (iTunes lookup id 6792544692, US, Dec 3, 2026)',
       },
     ],
-    // Free, no in-app purchases (App Store, Nov 25, 2026).
+    // Free, no in-app purchases (App Store, Dec 3, 2026).
     // The totals add up what the cards show, so Mopkin counts its monthly users.
-    totals: { revenue: 0, people: 526, source: 'The Monthly users number above' },
+    totals: { revenue: 0, people: 580, source: 'The Monthly users number above' },
   },
 ];
 

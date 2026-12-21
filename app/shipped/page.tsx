@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     siteName: 'Bryton Zoz',
     type: 'website',
     // A render of the first scene (re-render it when the numbers change).
-    images: [{ url: '/og-shipped.jpg', width: 1200, height: 630, alt: 'Pocket Factory on Shipped: $8,225 revenue, 163 orders, 139 customers' }],
+    images: [{ url: '/og-shipped.jpg', width: 1200, height: 630, alt: 'Pocket Factory on Shipped: $9,106 revenue, 187 orders, 161 customers' }],
   },
   twitter: {
     card: 'summary_large_image',

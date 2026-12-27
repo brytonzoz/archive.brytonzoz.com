@@ -56,15 +56,15 @@ export const SHIPPED_PROJECTS: ShippedProject[] = [
     stats: [
       {
         label: 'Revenue',
-        value: 9377.92,
+        value: 9812,
         format: 'usd',
-        source: 'Shopify net sales (after discounts and sales reversals, before shipping and tax), Sep 15 - Dec 27, 2026: FROM sales SHOW net_sales',
+        source: 'Shopify admin dashboard "Total sales", the figure reported on the dashboard (Dec 27, 2026; its date range is the one set on the dashboard, not confirmed through the API)',
       },
       {
         label: 'Orders',
-        value: 193,
+        value: 192,
         format: 'count',
-        source: 'Shopify orders not cancelled: ordersCount -status:cancelled, Sep 15 - Dec 27, 2026 (0 test; 2 cancelled orders left out)',
+        source: 'Shopify admin dashboard "Orders", the figure reported on the dashboard (Dec 27, 2026; same date range as the revenue figure)',
       },
       {
         label: 'Customers',
@@ -73,7 +73,7 @@ export const SHIPPED_PROJECTS: ShippedProject[] = [
         source: 'Shopify distinct customers with an order: FROM sales SHOW customers, Sep 15 - Dec 27, 2026',
       },
     ],
-    totals: { revenue: 9377.92, people: 167, source: 'The Revenue and Customers numbers above' },
+    totals: { revenue: 9812, people: 167, source: 'The Revenue and Customers numbers above' },
   },
   {
     slug: 'mopkin',
